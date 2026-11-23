@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "a0410016fddeb7900e40c68d0d33629562fe0c95e6266761d93d3e6b2e29026b",
+  "bench": "assembly",
+  "provenance": {
+    "backend": "agy",
+    "cli_version": "1.5.12",
+    "development_id": "20261120T171504588779_assembly_agy_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "0f85c752a934a5713de38bd0936a9085f1e5f8e0c35ba0188e454d86423140dc",
+    "mode": "agent",
+    "model": "gemini-4-neon-xhigh",
+    "original_receipt_sha256": "b2943fd50192d41495dbad696d45b3d235bf57ea69a754e5236f751d91d75354",
+    "prompt_sha256": "acdff4db7232835002ec8292a8356f2f2faebadac9712de66ac15259fb8a026d",
+    "reasoning_effort": null
+  },
+  "schema_version": 1,
+  "software": "StrataAsm"
+}
